@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>appscloudbox | Enterprise Cloud Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed": "#291800",
+              "on-primary-fixed-variant": "#ffffff",
+              "on-tertiary-fixed-variant": "#624000",
+              "primary": "#1D4ED8",
+              "secondary-container": "#3e495d",
+              "on-tertiary": "#442b00",
+              "tertiary": "#ffd59c",
+              "on-primary-container": "#ffffff",
+              "on-primary-fixed": "#ffffff",
+              "inverse-primary": "#3b82f6",
+              "surface-tint": "#1D4ED8",
+              "error": "#ffb4ab",
+              "surface-bright": "#37393e",
+              "primary-fixed": "#dbeafe",
+              "error-container": "#93000a",
+              "inverse-surface": "#e2e2e8",
+              "inverse-on-surface": "#2f3035",
+              "on-surface-variant": "#bbc9cf",
+              "on-secondary-fixed-variant": "#3c475a",
+              "outline-variant": "#3c494e",
+              "secondary-fixed": "#d8e3fb",
+              "surface-dim": "#111318",
+              "surface-container-low": "#1a1c20",
+              "secondary-fixed-dim": "#bcc7de",
+              "on-error-container": "#ffdad6",
+              "on-surface": "#e2e2e8",
+              "on-secondary-container": "#aeb9d0",
+              "surface-variant": "#333539",
+              "on-error": "#690005",
+              "on-secondary-fixed": "#111c2d",
+              "surface-container-high": "#282a2e",
+              "on-primary": "#ffffff",
+              "surface-container": "#1e2024",
+              "on-background": "#e2e2e8",
+              "surface-container-highest": "#333539",
+              "background": "#111318",
+              "primary-fixed-dim": "#1D4ED8",
+              "outline": "#859399",
+              "tertiary-fixed-dim": "#ffba49",
+              "on-secondary": "#263143",
+              "tertiary-fixed": "#ffddb1",
+              "primary-container": "#1D4ED8",
+              "on-tertiary-container": "#6b4700",
+              "tertiary-container": "#feb127",
+              "surface-container-lowest": "#0c0e12",
+              "surface": "#111318",
+              "secondary": "#bcc7de"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }</script>
+<style>        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-panel {
+            background: rgba(40, 42, 46, 0.7);
+            backdrop-filter: blur(20px);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1D4ED8 0%, #1e40af 100%);
+        }
+        body {
+            background-color: #111318;
+            color: #e2e2e8;
+        }</style>
+</head>
+<body class="font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="w-full sticky top-0 z-50 bg-[#1E2024] border-none shadow-none font-['Manrope'] antialiased text-sm tracking-tight">
+<div class="flex items-center justify-between px-6 h-16 w-full">
+<div class="flex items-center gap-8">
+<span class="text-xl font-bold tracking-tighter text-primary">appscloudbox</span>
+<div class="hidden md:flex gap-6">
+<a class="text-[#00D1FF] font-semibold border-b-2 border-[#00D1FF] pb-1 text-primary border-primary" href="#">Solutions</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">Pricing</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">Docs</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">Marketplace</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-500">search</span>
+<input class="bg-surface-container-lowest border-none rounded-md pl-10 pr-4 py-1.5 text-xs w-64 focus:ring-1 focus:ring-primary-container" placeholder="Search Infrastructure..." type="text"/>
+</div>
+<button class="p-2 text-slate-400 hover:bg-[#282A2E] rounded-md transition-all active:scale-95 duration-200">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-slate-400 hover:bg-[#282A2E] rounded-md transition-all active:scale-95 duration-200">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant/20">
+<img alt="User Profile" data-alt="professional headshot of an enterprise cloud architect in a modern office environment with soft blue lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOAqOj8bj55P6R2_FCE9P6-J220TIU0vVNSG-WB9GWoJuq3QkpIEg3Q0x3o6eqJl07KZdjGvickbY6ZCPST_uDzhkOAUeJHfs8q1TjoWg2mHKkoI7aQ46RRXo9-odQkNaj1iP-Ug4bPCHJhNvr6mQ74FQCp5wZPzcj0ott_oz1nrAXDx2w5sJwMf86CS7aGDcyQ1MfrWGNSLzCBlTBJiml9-X_hK8j6LoDah7eePFHI__f73lu8wZ1m_xADaj7gMet0N4x-AJAZgU"/>
+</div>
+</div>
+</div>
+</nav>
+<div class="flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="h-screen w-64 fixed left-0 top-0 pt-20 bg-[#1A1C20] flex flex-col gap-1 p-4 font-['Inter'] font-medium text-[13px] tracking-wide hidden lg:flex border-r border-outline-variant/10">
+<div class="px-3 mb-6">
+<p class="text-[10px] uppercase tracking-widest text-slate-500 mb-1">Categories</p>
+<p class="text-white font-bold text-sm">Enterprise Suite</p>
+</div>
+<a class="flex items-center gap-3 px-3 py-2 bg-[#282A2E] border-r-4 duration-150 ease-in-out text-[#2563EB] border-[#2563EB]" href="#">
+<span class="material-symbols-outlined text-lg">psychology</span>
+<span>AI Tools</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 hover:bg-[#1E2024] transition-all duration-150 ease-in-out hover:text-primary hover:text-[#2563EB]" href="#">
+<span class="material-symbols-outlined text-lg">shield</span>
+<span>Security</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 hover:bg-[#1E2024] transition-all duration-150 ease-in-out hover:text-primary hover:text-[#2563EB]" href="#">
+<span class="material-symbols-outlined text-lg">terminal</span>
+<span>DevOps</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 hover:bg-[#1E2024] transition-all duration-150 ease-in-out hover:text-primary hover:text-[#2563EB]" href="#">
+<span class="material-symbols-outlined text-lg">query_stats</span>
+<span>Analytics</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 hover:bg-[#1E2024] transition-all duration-150 ease-in-out hover:text-primary hover:text-[#2563EB]" href="#">
+<span class="material-symbols-outlined text-lg">database</span>
+<span>Database</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 hover:bg-[#1E2024] transition-all duration-150 ease-in-out hover:text-primary hover:text-[#2563EB]" href="#">
+<span class="material-symbols-outlined text-lg">hard_drive</span>
+<span>Storage</span>
+</a>
+<div class="mt-auto pt-6 border-t border-outline-variant/10 flex flex-col gap-1">
+<button class="mb-4 mx-2 py-2.5 rounded-md hero-gradient text-on-primary-fixed font-bold text-xs uppercase tracking-wider active:scale-95 transition-transform">
+                    Deploy New App
+                </button>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 transition-all hover:text-primary hover:text-[#2563EB]" href="#">
+<span class="material-symbols-outlined text-lg">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 transition-all hover:text-primary hover:text-[#2563EB]" href="#">
+<span class="material-symbols-outlined text-lg">contact_support</span>
+<span>Support</span>
+</a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="lg:ml-64 flex-1">
+<!-- Hero Section -->
+<section class="p-8 lg:p-12 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div class="order-2 lg:order-1">
+<span class="inline-block py-1 px-3 bg-primary-container/10 border border-primary-container/20 text-[10px] font-bold uppercase tracking-[0.2em] mb-6">Featured Infrastructure</span>
+<h1 class="font-headline text-5xl lg:text-7xl font-extrabold tracking-tighter text-white mb-6 leading-tight">
+                                Aetheris <br/><span class="text-primary-container">Flow Engine</span>
+</h1>
+<p class="text-slate-400 text-lg mb-8 max-w-lg leading-relaxed">
+                                Deploy the next generation of asynchronous data orchestration. Optimized for multi-region low-latency workloads with enterprise-grade security hardening.
+                            </p>
+<div class="flex flex-wrap gap-4">
+<button class="px-8 py-4 hero-gradient text-on-primary-fixed font-bold rounded-lg shadow-lg shadow-primary-container/20 active:scale-95 transition-all">
+                                    Start Deployment
+                                </button>
+<button class="px-8 py-4 border border-outline-variant/30 text-white font-semibold rounded-lg hover:bg-surface-container-high transition-all">
+                                    View Architecture
+                                </button>
+</div>
+</div>
+<div class="order-1 lg:order-2 relative">
+<div class="relative bg-surface-container-high rounded-xl overflow-hidden shadow-2xl border border-outline-variant/20">
+<img alt="Aetheris Dashboard" class="w-full h-auto opacity-90" data-alt="high-tech dark mode dashboard showing complex data visualizations, server metrics, and network activity with glowing blue accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi0qN8TVwHU6jO1yPLKvjRqKhjy35sBl1r2yhT99VKRpnfinXA6l_HOs8J7bucmG-ufSfE7cB96sxpryO_xXwVGNOFn3SOd7OIKUHkPvBA-z9HuiH-mFBYCXx7AWzlNAz6_nmDdl09461bgho6G2wbhj3nBbb-Fe1joeWWZq2xHWx0WEJzj_aZEKsExAX_B39ZXCeDUYU_iejTlNZQvQC5mhL79EOKF1V_JiTszbfAiNSf0cP-TGviLBteCrLr_cyuo_96hRNAVRM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-high/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-center glass-panel p-4 rounded-lg border border-white/5">
+<div>
+<p class="text-[10px] text-slate-500 uppercase">Current Uptime</p>
+<p class="text-primary-container font-mono font-bold">99.9998%</p>
+</div>
+<div class="text-right">
+<p class="text-[10px] text-slate-500 uppercase">Throughput</p>
+<p class="text-white font-mono font-bold">14.2 TB/s</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Performance Ranking -->
+<section class="py-16 px-8 lg:px-12 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-headline text-3xl font-bold text-white mb-2">High Performers</h2>
+<p class="text-slate-500 text-sm">Top verified infrastructures by deployment velocity and stability.</p>
+</div>
+<button class="text-primary-container text-xs font-bold uppercase tracking-widest hover:underline flex items-center gap-2">
+                            View Full Report <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="grid md:grid-cols-3 gap-6">
+<!-- Rank 01 -->
+<div class="bg-surface p-6 rounded-xl border-l-4 border-primary-container relative group hover:bg-surface-container-high transition-all">
+<span class="absolute top-4 right-6 text-4xl font-black text-outline-variant/20 italic group-hover:text-primary-container/10 transition-colors">01</span>
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-2xl">database</span>
+</div>
+<div>
+<h3 class="font-bold text-white">TitanSQL v4</h3>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.98</span>
+</div>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between text-xs">
+<span class="text-slate-500 uppercase tracking-tighter">IOPS Performance</span>
+<span class="text-white font-mono">2.4M/s</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full">
+<div class="bg-primary-container h-full rounded-full w-[96%]"></div>
+</div>
+<div class="flex justify-between text-xs pt-2">
+<span class="text-slate-500 uppercase tracking-tighter">Availability</span>
+<span class="text-primary-container">Verified Enterprise</span>
+</div>
+</div>
+</div>
+<!-- Rank 02 -->
+<div class="bg-surface p-6 rounded-xl border-l-4 border-slate-700 relative group hover:bg-surface-container-high transition-all">
+<span class="absolute top-4 right-6 text-4xl font-black text-outline-variant/20 italic group-hover:text-slate-500/10 transition-colors">02</span>
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-lg bg-slate-800 flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined text-2xl">memory</span>
+</div>
+<div>
+<h3 class="font-bold text-white">NeuralNode Edge</h3>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.92</span>
+</div>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between text-xs">
+<span class="text-slate-500 uppercase tracking-tighter">Inference Speed</span>
+<span class="text-white font-mono">18ms</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full">
+<div class="bg-slate-400 h-full rounded-full w-[88%]"></div>
+</div>
+<div class="flex justify-between text-xs pt-2">
+<span class="text-slate-500 uppercase tracking-tighter">Security Grade</span>
+<span class="text-white">SOC-2 Type II</span>
+</div>
+</div>
+</div>
+<!-- Rank 03 -->
+<div class="bg-surface p-6 rounded-xl border-l-4 border-slate-700 relative group hover:bg-surface-container-high transition-all">
+<span class="absolute top-4 right-6 text-4xl font-black text-outline-variant/20 italic group-hover:text-slate-500/10 transition-colors">03</span>
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-lg bg-slate-800 flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined text-2xl">lan</span>
+</div>
+<div>
+<h3 class="font-bold text-white">GhostProxy Pro</h3>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.89</span>
+</div>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between text-xs">
+<span class="text-slate-500 uppercase tracking-tighter">Global Latency</span>
+<span class="text-white font-mono">120ms (Avg)</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full">
+<div class="bg-slate-400 h-full rounded-full w-[82%]"></div>
+</div>
+<div class="flex justify-between text-xs pt-2">
+<span class="text-slate-500 uppercase tracking-tighter">Network Reach</span>
+<span class="text-white">Global CDN</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Enterprise Library -->
+<section class="py-20 px-8 lg:px-12 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline text-4xl font-extrabold text-white mb-4">Enterprise Library</h2>
+<div class="w-24 h-1 mx-auto rounded-full mb-6 bg-primary"></div>
+<p class="text-slate-400 max-w-2xl mx-auto">
+                            Browse our curated catalog of production-ready infrastructure stacks. Every image is pre-hardened for deployment.
+                        </p>
+</div>
+<div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-8">
+<!-- Product Card 1 -->
+<div class="bg-surface-container group rounded-xl overflow-hidden border border-outline-variant/15 flex flex-col hover:border-primary-container/50 transition-colors">
+<div class="relative h-56 overflow-hidden">
+<img alt="Server Cluster" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="close-up of glowing blue server rack indicators in a clean, dark high-density data center with futuristic atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJDrRzKHo8TSdQhAHfxh8qGTEXLshnyn5WelCKyM-hU2psaK_4e0e1GL6iYD4bChAlA9TNDNKTNU66helnxFg73RC9wJtTTOlEHXK_jtFE9sO5yfEb3OErNre4TQaQfAcywXDUfVdkC3YQ2vewA8g0hs_jeufgaswTAoOunIxSwjGDPr6ZTBbhl-chaU-NjE0Npj3-KA4SXtXhdxzvRyPu3neDD89k_pG2nsKJGgsRHQYsOYg05IsniB8Z7sbw_DZHU3rCzSbKulA"/>
+<div class="absolute top-4 left-4 flex items-center gap-2 bg-surface-container-lowest/80 backdrop-blur-md px-2 py-1 rounded text-[10px] font-bold border border-primary/30">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">verified</span>
+                                    VERIFIED
+                                </div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold text-white">KubeStack Enterprise</h3>
+<span class="text-slate-500 text-xs font-mono">$1.42/hr</span>
+</div>
+<p class="text-sm text-slate-400 mb-6 flex-1">Fully managed Kubernetes orchestration with integrated Istio service mesh and Prometheus monitoring.</p>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<div class="flex -space-x-2">
+<div class="w-6 h-6 rounded-full border border-surface bg-slate-700 flex items-center justify-center text-[10px] text-white">A</div>
+<div class="w-6 h-6 rounded-full border border-surface bg-slate-600 flex items-center justify-center text-[10px] text-white">B</div>
+<div class="w-6 h-6 rounded-full border border-surface bg-slate-500 flex items-center justify-center text-[10px] text-white">+8</div>
+</div>
+<button class="flex items-center gap-2 text-white bg-surface-container-high px-4 py-2 rounded-lg text-sm font-bold hover:bg-primary-container hover:text-on-primary-fixed transition-colors">
+                                        Deploy <span class="material-symbols-outlined text-sm">rocket_launch</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-surface-container group rounded-xl overflow-hidden border border-outline-variant/15 flex flex-col hover:border-primary-container/50 transition-colors">
+<div class="relative h-56 overflow-hidden">
+<img alt="Cloud Network" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="abstract digital representation of a global fiber optic network with bright data streams flowing across a dark blue grid" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDORcPS0Imc4XkBbpT8-fQL-jeQrNsICzgILvzRA-wMVF_L3V8EnA_U0-XjQmo9GZOstDQTqoHsLuX_EZoUiaOk2qmjsQecvjAWMaOAdH4G1DUazPkTyu_rQRhU8v7sNkDrFcAaQd93kq71aOQ4vlf2cMaesMqItovfyAsiohoFNgAWgAOmD5AbKoWUQYspSciE3RR_ECCn6F5wDR5auBYdlFKibo5Ld-CUmJJ8avEeEFFxOGili3daYzQz36t3UtCQ7Elw_Pw988Q"/>
+<div class="absolute top-4 left-4 flex items-center gap-2 bg-surface-container-lowest/80 backdrop-blur-md px-2 py-1 rounded text-[10px] font-bold border border-primary/30">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">verified</span>
+                                    VERIFIED
+                                </div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold text-white">SecureGateway 3.0</h3>
+<span class="text-slate-500 text-xs font-mono">$0.85/hr</span>
+</div>
+<p class="text-sm text-slate-400 mb-6 flex-1">Zero-trust network access with AI-powered anomaly detection and automated DDoS mitigation protocols.</p>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<div class="flex -space-x-2">
+<div class="w-6 h-6 rounded-full border border-surface bg-slate-700 flex items-center justify-center text-[10px] text-white">C</div>
+<div class="w-6 h-6 rounded-full border border-surface bg-slate-600 flex items-center justify-center text-[10px] text-white">D</div>
+<div class="w-6 h-6 rounded-full border border-surface bg-slate-500 flex items-center justify-center text-[10px] text-white">+4</div>
+</div>
+<button class="flex items-center gap-2 text-white bg-surface-container-high px-4 py-2 rounded-lg text-sm font-bold hover:bg-primary-container hover:text-on-primary-fixed transition-colors">
+                                        Deploy <span class="material-symbols-outlined text-sm">rocket_launch</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-surface-container group rounded-xl overflow-hidden border border-outline-variant/15 flex flex-col hover:border-primary-container/50 transition-colors">
+<div class="relative h-56 overflow-hidden">
+<img alt="Data Analytics" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="aerial satellite view of earth with glowing data connections and bright network hubs over dark oceans at night" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHhj4-xkmP0zPqxQKvzwBwsnXhbGISHiijgWJomNuVyXeI9gizjLUT3UMt96tkRrFNh5wU-Ud6Ma7VMAZGbHeacZbCgExEPz8APztoW1j_JN_XEx3GzOucJBoB_g95HKHXgorN-O9Ld5PFleQxD4ZmkdnWNix_rJTJzuEppXUBKYrOV1yeYNvLaKS86LQQ9dHcAqAlICInFmGoI4UEjXHxQ4muHmgjsLfw4ry-Ex7hZZJkxZvEcBnb0E7SLAscf6AJMLzui-CoBTM"/>
+<div class="absolute top-4 left-4 flex items-center gap-2 bg-surface-container-lowest/80 backdrop-blur-md px-2 py-1 rounded text-[10px] font-bold border border-primary/30">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">verified</span>
+                                    VERIFIED
+                                </div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold text-white">InsightCore Analytics</h3>
+<span class="text-slate-500 text-xs font-mono">$2.10/hr</span>
+</div>
+<p class="text-sm text-slate-400 mb-6 flex-1">Distributed data warehouse for petabyte-scale real-time analysis with built-in BI visualization tools.</p>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<div class="flex -space-x-2">
+<div class="w-6 h-6 rounded-full border border-surface bg-slate-700 flex items-center justify-center text-[10px] text-white">E</div>
+<div class="w-6 h-6 rounded-full border border-surface bg-slate-600 flex items-center justify-center text-[10px] text-white">F</div>
+<div class="w-6 h-6 rounded-full border border-surface bg-slate-500 flex items-center justify-center text-[10px] text-white">+12</div>
+</div>
+<button class="flex items-center gap-2 text-white bg-surface-container-high px-4 py-2 rounded-lg text-sm font-bold hover:bg-primary-container hover:text-on-primary-fixed transition-colors">
+                                        Deploy <span class="material-symbols-outlined text-sm">rocket_launch</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-16 flex justify-center">
+<button class="px-8 py-3 border border-outline-variant/30 text-white rounded-lg flex items-center gap-3 hover:bg-surface-container-high transition-all">
+                            Browse All 420+ Products
+                            <span class="material-symbols-outlined">grid_view</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- Footer -->
+<footer class="w-full mt-auto py-8 bg-[#0C0E12] border-t border-[#3C494E]/15 font-['Inter'] text-xs uppercase tracking-widest">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 w-full gap-8">
+<div class="flex flex-col gap-4 items-center md:items-start">
+<span class="text-[#A4E6FF] font-semibold text-sm">appscloudbox</span>
+<p class="text-slate-600 normal-case tracking-normal text-center md:text-left">© 2024 appscloudbox. The Digital Vault.</p>
+<div class="flex gap-4">
+<a class="text-slate-600 hover:text-[#00D1FF] transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-slate-600 hover:text-[#00D1FF] transition-colors opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-slate-600 hover:text-[#00D1FF] transition-colors opacity-80 hover:opacity-100" href="#">Security Audit</a>
+<a class="text-slate-600 hover:text-[#00D1FF] transition-colors opacity-80 hover:opacity-100" href="#">API Status</a>
+</div>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-3 gap-12 text-slate-500">
+<div class="flex flex-col gap-3">
+<p class="text-white font-bold mb-2">Platform</p>
+<a class="hover:text-[#00D1FF] transition-colors" href="#">Marketplace</a>
+<a class="hover:text-[#00D1FF] transition-colors" href="#">Integrations</a>
+<a class="hover:text-[#00D1FF] transition-colors" href="#">API Docs</a>
+</div>
+<div class="flex flex-col gap-3">
+<p class="text-white font-bold mb-2">Company</p>
+<a class="hover:text-[#00D1FF] transition-colors" href="#">About</a>
+<a class="hover:text-[#00D1FF] transition-colors" href="#">Careers</a>
+<a class="hover:text-[#00D1FF] transition-colors" href="#">Security</a>
+</div>
+<div class="hidden lg:flex flex-col gap-3">
+<p class="text-white font-bold mb-2">Social</p>
+<a class="hover:text-[#00D1FF] transition-colors" href="#">Twitter</a>
+<a class="hover:text-[#00D1FF] transition-colors" href="#">LinkedIn</a>
+<a class="hover:text-[#00D1FF] transition-colors" href="#">GitHub</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
